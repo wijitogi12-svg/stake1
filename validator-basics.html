@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MethProtocol Validator Basics</title>
+  <link rel="stylesheet" href="css2.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header" data-header>
+      <div class="container">
+        <div class="navbar">
+          <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MethProtocol</span></a>
+          <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contacts.html">Contacts</a>
+            <a href="rewards-guide.html">Rewards Guide</a>
+            <a href="market-updates.html">News Desk</a>
+          </nav>
+          <a class="primary-button hidden-mobile" href="faq.html">FAQ</a>
+          <button class="relative flex items-center justify-center size-9 rounded cursor-pointer primary-button" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>☰</button>
+        </div>
+        <div class="menu-panel" data-menu-panel>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contacts.html">Contacts</a>
+          <a href="rewards-guide.html">Rewards Guide</a>
+          <a href="market-updates.html">News Desk</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-hero two-column">
+        <div>
+          <span class="eyebrow">Learning Pillar /validator-basics.html</span>
+          <h1><span class="gradient-text">Validator basics</span> for users who need operational clarity.</h1>
+          <p>Validators are central to proof-of-stake networks, yet many new participants never see what validators actually do. This page explains the role validators play in proposing and confirming blocks, maintaining uptime, signing messages, and following protocol rules under penalty of downtime or slashing. It also clarifies the difference between delegating to a validator and running a validator independently, which is one of the most important distinctions in staking education.</p>
+        </div>
+        <div class="page-hero-media">
+          <img src="abstract-low-poly-with-connecting-lines-dots_1048-7721.jpg" alt="Validator network visualization">
+        </div>
+      </section>
+
+      <section class="page-section two-column">
+        <article class="copy-block">
+          <h2>1. What validators are responsible for</h2>
+          <p>In proof-of-stake systems, validators replace or complement the energy-intensive mining process found in earlier consensus designs. They maintain software, follow consensus rules, stay online, and help the network finalize activity. Their stake or delegated backing acts as economic weight, which is why the quality of validator operations matters directly to the network and indirectly to the user. Reliable validators invest in monitoring, security, client updates, key management, and failover processes because even short outages can reduce rewards or harm reputation.</p>
+          <p>For delegators, this means validator selection is not just a cosmetic choice. The operator’s competence, transparency, and decentralization footprint can all affect the quality of the staking experience.</p>
+        </article>
+        <article class="timeline">
+          <h2>2. Delegation vs. self-operation</h2>
+          <ul>
+            <li><strong>Delegation:</strong> the simplest route for most users; tokens stay assigned to a chosen validator while the operator handles infrastructure.</li>
+            <li><strong>Self-operation:</strong> more control, but requires technical skills, secure infrastructure, and ongoing maintenance.</li>
+            <li><strong>Institutional service providers:</strong> useful for organizations that want uptime support and reporting without building everything internally.</li>
+            <li><strong>Key question:</strong> which model matches your tolerance for custody, complexity, and operational responsibility?</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="page-section two-column">
+        <div class="media-frame">
+          <img src="3d-background-with-hexagonal-shapes-texture_23-2150473197.jpg" alt="Technical hexagonal texture">
+        </div>
+        <article class="copy-block">
+          <h2>3. What to review before choosing a validator</h2>
+          <p>Users should examine uptime history, commission policy, public documentation, governance participation, and whether the operator relies on diverse infrastructure or a single point of failure. It is also useful to look at how concentrated stake is across the network because delegating to already dominant operators may increase systemic centralization. A balanced staking ecosystem depends not only on users earning rewards, but also on stake being distributed in ways that support resilience and healthy governance.</p>
+          <p>For a complete workflow, pair this page with <a href="rewards-guide.html">/rewards-guide.html</a> to understand incentives and <a href="risk-management.html">/risk-management.html</a> to prepare for downside scenarios. The full site map remains visible through <a href="index.html#features">/index.html#features</a>.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-grid"><div><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MethProtocol</span></a></div><div class="footer-links"><a href="about.html">About</a><a href="contacts.html">Contacts</a><a href="risk-management.html">Risk Management</a></div><div><p class="footer-copy">© <span data-year></span> MethProtocol.</p></div></div></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
