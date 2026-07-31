@@ -518,6 +518,7 @@ button {
 }
 
 .relative.flex.items-center.justify-center.size-9.rounded.cursor-pointer.primary-button {
+  display: none;
   width: 48px;
   height: 48px;
   padding: 0;
@@ -559,6 +560,10 @@ button {
   .menu-panel.is-open {
     display: grid;
     gap: 14px;
+  }
+
+  .relative.flex.items-center.justify-center.size-9.rounded.cursor-pointer.primary-button {
+    display: inline-flex;
   }
 
   .menu-panel a,
